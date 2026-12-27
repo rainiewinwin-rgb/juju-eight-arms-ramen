@@ -1,5 +1,11 @@
 # Eight Arms, One Ramen Pot
 
+![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)
+![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/rainiewinwin-rgb/juju-eight-arms-ramen/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/rainiewinwin-rgb/juju-eight-arms-ramen/reward.svg)
+
+Competition: https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0
+
 A focused octopus chef running a busy ramen kitchen, all eight tentacles
 multitasking: lifting noodles, ladling broth, wok-frying vegetables,
 placing an egg, serving customers, wiping sweat, ringing the bell and
